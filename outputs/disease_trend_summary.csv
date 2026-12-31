@@ -1,0 +1,7 @@
+disease_key,disease,season_mean,peak_risk,peak_tier,peak_date,days_mod_or_high,days_high_or_crit,pre_heading_mean,heading_mean,grainfill_mean,season_mk_tau,season_mk_pval,season_trend,recent14d_slope,recent14d_trend,current_score,forecast_7d_score
+fusarium_head_blight,Fusarium Head Blight (FHB),20.6,51.4,High,2022-06-20,29,2,9.7,41.8,22.4,0.19,0.0123,Increasing,-0.13,Decreasing,7.0,6.8
+stripe_rust,Stripe (Yellow) Rust,55.5,88.9,Critical,2022-06-13,70,47,60.8,74.7,42.5,-0.235,0.0019,Decreasing,-2.66,Decreasing,7.1,0.0
+leaf_rust,Leaf (Brown) Rust,46.2,79.3,Critical,2022-06-13,61,42,33.4,62.9,51.8,0.232,0.0022,Increasing,-2.372,Decreasing,21.7,13.7
+septoria_blotch,Septoria Tritici Blotch,49.8,84.0,Critical,2022-06-16,67,39,50.0,72.3,40.3,-0.151,0.0457,Decreasing,-1.86,Decreasing,13.8,6.8
+powdery_mildew,Powdery Mildew,40.5,60.0,High,2022-07-08,69,15,37.6,40.0,43.6,0.167,0.0276,Increasing,-1.232,Decreasing,22.4,16.4
+composite_alert_score,Composite Disease Alert,44.3,61.7,High,2022-06-13,73,33,43.9,53.6,40.9,-0.08,0.2927,Stable,-1.167,Decreasing,22.5,18.0

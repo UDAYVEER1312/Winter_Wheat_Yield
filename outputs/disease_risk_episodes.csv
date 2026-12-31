@@ -1,0 +1,13 @@
+disease,start_date,end_date,duration_days,peak_risk,mean_temp_c,mean_rh_pct,total_precip
+Fusarium Head Blight (FHB),2022-06-14,2022-06-15,2,41.6,11.2,69.0,0.0
+Fusarium Head Blight (FHB),2022-06-18,2022-06-24,7,51.4,14.1,71.5,0.46
+Fusarium Head Blight (FHB),2022-07-03,2022-07-08,6,51.1,17.3,74.5,0.33
+Stripe (Yellow) Rust,2022-05-16,2022-07-17,63,88.9,14.8,69.3,3.93
+Leaf (Brown) Rust,2022-06-03,2022-07-23,51,79.3,16.5,68.2,3.4
+Septoria Tritici Blotch,2022-05-18,2022-05-19,2,41.5,8.1,63.8,0.03
+Septoria Tritici Blotch,2022-05-27,2022-06-30,35,84.0,14.2,71.7,3.31
+Septoria Tritici Blotch,2022-07-03,2022-07-17,15,63.3,18.5,67.5,0.36
+Powdery Mildew,2022-05-27,2022-06-03,8,54.7,12.3,75.4,0.69
+Powdery Mildew,2022-06-07,2022-06-10,4,47.7,15.8,71.0,0.52
+Powdery Mildew,2022-06-21,2022-06-27,7,48.7,17.3,61.8,0.0
+Powdery Mildew,2022-07-02,2022-07-20,19,60.0,18.4,66.0,0.43
